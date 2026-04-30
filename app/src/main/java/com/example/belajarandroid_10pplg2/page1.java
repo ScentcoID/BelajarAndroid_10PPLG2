@@ -34,6 +34,7 @@ public class page1 extends AppCompatActivity {
         ed1 = findViewById(R.id.ed1);
         ed2 = findViewById(R.id.ed2);
         btn1 = findViewById(R.id.btn1);
+        btn2 = findViewById(R.id.btn2);
 
         sp = getSharedPreferences("MyUserPrefs", Context.MODE_PRIVATE);
 
