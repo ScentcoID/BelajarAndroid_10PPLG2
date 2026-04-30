@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PersegiPanjang">
+
+    <TextView
+        android:id="@+id/txtPersegi"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textSize="25dp"
+        android:text="PERSEGI PANJANG"
+        android:layout_margin="20dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        app:layout_constraintTop_toBottomOf="@id/txtPersegi"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/edPanjang"
+        android:id="@+id/edLebar"
+        android:layout_margin="20dp"
+        android:hint="Lebar"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        app:layout_constraintEnd_toStartOf="@id/edLebar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtPersegi"
+        android:hint="Panjang"
+        android:layout_margin="20dp"
+        android:id="@+id/edPanjang"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"/>
+
+
+    <Button
+
+        android:id="@+id/btnLuas"
+        android:layout_width="150dp"
+        android:layout_height="55dp"
+        android:layout_margin="20dp"
+        android:layout_marginTop="36dp"
+        android:text="Luas"
+        android:textSize="17dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnKeliling"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edPanjang" />
+
+    <Button
+        android:id="@+id/btnKeliling"
+        android:layout_width="150dp"
+        android:layout_height="55dp"
+        android:layout_margin="20dp"
+        android:text="Keliling"
+        android:textSize="17dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnLuas" />
+
+    <TextView
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id="@+id/txtHasil1"
+        android:text="Hasil"
+        android:textSize="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

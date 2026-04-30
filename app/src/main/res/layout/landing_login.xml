@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools           ="http://schemas.android.com/tools"
+    android:id            ="@+id/main"
+    android:layout_width  ="match_parent"
+    android:layout_height ="match_parent"
+    android:background    ="@drawable/gradient_bg"
+    android:orientation   ="vertical"
+    tools:context         =".MainActivity">
+
+
+    <ImageView
+        android:layout_width        ="500dp"
+        android:layout_height       ="300dp"
+        android:layout_marginBottom ="20sp"
+        android:src                 ="@drawable/bosewhite" />
+
+    <TextView
+        android:layout_width        ="match_parent"
+        android:layout_height       ="wrap_content"
+        android:layout_marginBottom ="15sp"
+        android:fontFamily          ="@font/montserrat_font"
+        android:gravity             ="center"
+        android:text                ="Welcome To Bose App"
+        android:textColor           ="@color/white"
+        android:textSize            ="20sp"
+        android:textStyle           ="bold" />
+
+
+    <EditText
+        android:id                   ="@+id/edUsername"
+        android:layout_width         ="300sp"
+        android:layout_height        ="wrap_content"
+        android:layout_gravity       ="center"
+        android:layout_marginVertical="15sp"
+        android:backgroundTint       ="@color/white"
+        android:fontFamily           ="@font/montserrat_font"
+        android:hint                 ="Username"
+        android:textAlignment        ="center"
+        android:textColor            ="@color/white"
+        android:textColorHint        ="@color/white"
+        android:textSize             ="15sp" />
+
+    <EditText
+        android:id                   ="@+id/edPassword"
+        android:layout_width         ="300sp"
+        android:layout_height        ="wrap_content"
+        android:layout_gravity       ="center"
+        android:backgroundTint       ="@color/white"
+        android:fontFamily           ="@font/montserrat_font"
+        android:hint                 ="Password"
+        android:inputType            ="textPassword"
+        android:textAlignment        ="center"
+        android:textColor            ="@color/white"
+        android:textColorHint        ="@color/white"
+        android:textSize             ="15sp" />
+
+    <Button
+        android:id                   ="@+id/btnLogin"
+        android:layout_width         ="200sp"
+        android:layout_height        ="wrap_content"
+        android:layout_gravity       ="center"
+        android:layout_marginTop     ="70sp"
+        android:fontFamily           ="@font/montserrat_font"
+        android:text                 ="Login"
+        android:textStyle            ="bold" />
+
+    <Button
+        android:id                   ="@+id/btnDont"
+        android:layout_width         ="300sp"
+        android:layout_height        ="wrap_content"
+        android:layout_gravity       ="center"
+        android:layout_marginTop     ="40sp"
+        android:fontFamily="@font/montserrat_font"
+        android:text="Don't Have an Account ?"
+        android:textStyle="bold" />
+
+
+</LinearLayout>

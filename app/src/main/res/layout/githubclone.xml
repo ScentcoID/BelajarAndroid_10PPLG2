@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".X_Clone">
+
+    <ImageView
+        android:layout_marginTop="200dp"
+        android:id="@+id/imgGithub"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:src="@drawable/github"
+        android:padding="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="220dp"/>
+
+
+
+    <com.google.android.material.button.MaterialButton
+        app:layout_constraintBottom_toTopOf="@id/tvUse"
+        android:id="@+id/btnGithub"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="SIGN IN TO GITHUB.COM"
+        android:textColor="#000000"
+        android:layout_marginTop="180dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintTop_toBottomOf="@id/imgGithub"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:backgroundTint="#FFFFFF"
+        app:cornerRadius="10dp"
+        android:padding="12dp"/>
+
+    <TextView
+        app:layout_constraintBottom_toTopOf="@id/btnEnterprise"
+        android:id="@+id/tvUse"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnGithub"
+        android:textAlignment="center"
+        android:alpha="0.5"
+        android:fontFamily="@font/chirp_medium"
+        android:textColor="@color/white"
+        android:text="Use your account to sign up to Github.com"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+    <com.google.android.material.button.MaterialButton
+        app:layout_constraintBottom_toTopOf="@id/btnEnterprise"
+        android:id="@+id/btnEnterprise"
+        android:backgroundTint="#201F24"
+        app:cornerRadius="10dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvUse"
+        android:text="SIGN IN WITH GITHUB ENTERPRISE"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:padding="10dp"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        app:layout_constraintEnd_toStartOf="@id/tvTerms"
+        android:textSize="11dp"
+        android:id="@+id/tvBy"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="1000dp"
+        app:layout_constraintTop_toBottomOf="@id/btnEnterprise"
+        app:layout_constraintStart_toStartOf="parent"
+        android:fontFamily="@font/chirp_medium"
+        android:textColor="@color/white"
+        android:text="By signing in you accept our"
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/tvTerms"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="19dp"
+        android:layout_marginRight="170dp"
+        android:autoLink="web"
+        android:clickable="true"
+        android:text="Terms of use"
+        android:textColor="#27C5F5"
+        android:textSize="13dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvBy"
+        app:layout_constraintTop_toBottomOf="@id/btnEnterprise" />
+
+    <TextView
+        android:id="@+id/tvAnd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="129dp"
+        android:padding="10dp"
+        android:text="and"
+        android:textColor="@color/white"
+        android:textSize="13dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.07"
+        app:layout_constraintStart_toEndOf="@id/tvTerms"
+        app:layout_constraintTop_toBottomOf="@id/btnEnterprise" />
+
+    <TextView
+        android:layout_marginLeft="70dp"
+        app:layout_constraintStart_toEndOf="@id/tvTerms"
+        android:autoLink="web"
+        android:clickable="true"
+        android:layout_marginRight="60dp"
+        android:layout_marginTop="10dp"
+        android:textSize="13dp"
+        android:id="@+id/tvPrivacy"
+        android:textColor="#27C5F5"
+        app:layout_constraintTop_toBottomOf="@id/btnEnterprise"
+        app:layout_constraintEnd_toEndOf="@id/btnEnterprise"
+        android:text="Privacy Policy"
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="70dp"
+        android:autoLink="web"
+        android:clickable="true"
+        android:padding="10dp"
+        android:text="Trouble Sign In?"
+        android:textColor="#27C5F5"
+        android:textSize="13dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTerms" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
