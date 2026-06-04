@@ -5,7 +5,7 @@
     android:id            ="@+id/main"
     android:layout_width  ="match_parent"
     android:layout_height ="match_parent"
-    android:background    ="@drawable/gradient_bg"
+    android:background    ="@color/black"
     android:orientation   ="vertical"
     tools:context         =".MainActivity">
 
@@ -14,7 +14,7 @@
         android:layout_width        ="500dp"
         android:layout_height       ="300dp"
         android:layout_marginBottom ="20sp"
-        android:src                 ="@drawable/bosewhite" />
+        android:src                 ="@drawable/tidal" />
 
     <TextView
         android:layout_width        ="match_parent"
@@ -22,7 +22,7 @@
         android:layout_marginBottom ="15sp"
         android:fontFamily          ="@font/montserrat_font"
         android:gravity             ="center"
-        android:text                ="Welcome To Bose App"
+        android:text                ="Welcome To Tidal App"
         android:textColor           ="@color/white"
         android:textSize            ="20sp"
         android:textStyle           ="bold" />

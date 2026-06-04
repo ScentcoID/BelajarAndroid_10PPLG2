@@ -48,7 +48,7 @@ public class page1 extends AppCompatActivity {
 
                 editor.putString("Nama Band", namabandStr);
                 editor.putString("Asal Sekolah", asalsekolahsStr);
-                editor.commit();
+                editor.apply();
                 Toast.makeText(page1.this, "Band Mu Telah Terdaftar!", Toast.LENGTH_LONG).show();
             }
         });
